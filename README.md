@@ -53,15 +53,22 @@ What did we use?
 
 ## Project Screenshots
 
-![Full Network Topology](./Screenshots/Full%20Network%20Topology.png)
+## Project Screenshots
 
-![Control Rooms](./Screenshots/Control%20Rooms.png)
+### 1. Full Network Topology
+![Full Network Topology](./Full%20Network%20Topology.png)
 
-![IoT Devices](./Screenshots/IoT%20devices.png)
+### 2. Network Control Rooms
+![Control Rooms](./Control%20Rooms.png)
 
-![VoIP Connection](./Screenshots/VoIP%20connection.png)
+### 3. IoT Devices
+![IoT Devices](./IoT%20devices.png)
 
-![Connectivity Test](./Screenshots/Connectivity%20Test.png)
+### 4. VoIP Communication
+![VoIP Connection](./VoIP%20connection.png)
+
+### 5. Connectivity Testing
+![Connectivity Test](./Connectivity%20Test.png)
 
  Project File
  [text](<Smart Building Network.pkt>)
